@@ -1,12 +1,15 @@
 # D-Lab Excel Fundamentals Workshop
 
+[![Open Slides](https://img.shields.io/badge/open-slides%20-purple)](LINK)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 This repository contains the materials for the D-Lab Excel Fundamentals workshop.
 
 ## Prerequisites
 
 No prior Excel experience is assumed.
 
-Check out D-Lab's Workshop Catalog to browse all workshops, see what is running now, and review prerequisites.
+Check out [D-Lab's Workshop Catalog](https://dlab-berkeley.github.io/dlab-workshops/) to browse all workshops, see what is running now, and review prerequisites.
 
 ## Workshop Overview
 
@@ -35,7 +38,7 @@ Before the workshop:
 1. Make sure Microsoft Excel is installed on your computer or available through Microsoft 365.
 2. Download the workshop workbook from this repository or the linked Google Drive folder.
 3. Open the workbook in Microsoft Excel.
-4. Open the workshop slides.
+4. Open the [workshop slides](LINK).
 5. Save a copy of the workbook before beginning the exercises.
 
 ## Workshop Materials
@@ -66,4 +69,3 @@ Visit the D-Lab homepage to learn more about upcoming workshops, consulting, dat
 ## Contributors
 
 - Lance Santana
-- [Add other contributors here]
