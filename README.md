@@ -48,6 +48,11 @@ This repository includes:
 - [Workshop slides](https://docs.google.com/presentation/d/1OI91R5Iu6auNDFxiG3wjagVeiw7QvO_vM-Fp9tCapCc/edit?slide=id.g3cf96b3aeb8_0_328#slide=id.g3cf96b3aeb8_0_328)
 - [Excel workbook / dataset](https://drive.google.com/drive/folders/1L5dgfjUZS-dLrFo2cwwbbbYSK_euCHar)
 
+
+### Optional practice: Text that looks like an error
+
+In a [two-cell spreadsheet exercise](https://israeldi.github.io/calcreceipt/identify-the-formula-error/), both cells display `#REF!`. Predict which cell holds an error, then reveal the answer in the browser. You can also download the fictional workbook and select B5 and B6 in Excel to compare the formulas in the formula bar. B5 uses `="#REF!"` to return text. B6 contains the broken reference `=#REF!`.
+
 ## About the UC Berkeley D-Lab
 
 D-Lab works with Berkeley faculty, research staff, and students to advance data-intensive social science and humanities research. D-Lab provides practical training, consulting, resources, and space to support learners at all skill levels. No programming, statistical, or computer science background is necessary to get started with many D-Lab services.
